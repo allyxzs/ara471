@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460" role="img" aria-label="Entropia efetiva das senhas fictícias da demo">
+<rect width="820" height="460" fill="#101a2e"/>
+<circle cx="40" cy="30" r="1.6" fill="#cfe3ff" opacity="0.8"/>
+<circle cx="120" cy="58" r="1.6" fill="#cfe3ff" opacity="0.8"/>
+<circle cx="700" cy="36" r="1.6" fill="#cfe3ff" opacity="0.8"/>
+<circle cx="770" cy="80" r="1.6" fill="#cfe3ff" opacity="0.8"/>
+<circle cx="640" cy="22" r="1.6" fill="#cfe3ff" opacity="0.8"/>
+<circle cx="300" cy="26" r="1.6" fill="#cfe3ff" opacity="0.8"/>
+<circle cx="470" cy="44" r="1.6" fill="#cfe3ff" opacity="0.8"/>
+<circle cx="60" cy="120" r="1.6" fill="#cfe3ff" opacity="0.8"/>
+<circle cx="790" cy="150" r="1.6" fill="#cfe3ff" opacity="0.8"/>
+<circle cx="180" cy="18" r="1.6" fill="#cfe3ff" opacity="0.8"/>
+<circle cx="756" cy="52" r="22" fill="#f4ead2"/><circle cx="747" cy="46" r="19" fill="#101a2e"/>
+<text x="36" y="44" font-family="Georgia, serif" font-size="25" fill="#f4ead2">ARA 471 · Vigia de Senhas</text>
+<text x="36" y="68" font-family="Georgia, serif" font-size="14" fill="#9fb4d8">Entropia efetiva (bits) das senhas fictícias da ronda de demonstração</text>
+<line x1="314.0" y1="78" x2="314.0" y2="406" stroke="#33456b" stroke-dasharray="3 4"/>
+<text x="314.0" y="424" font-family="monospace" font-size="11" fill="#9fb4d8" text-anchor="middle">28</text>
+<line x1="395.7" y1="78" x2="395.7" y2="406" stroke="#33456b" stroke-dasharray="3 4"/>
+<text x="395.7" y="424" font-family="monospace" font-size="11" fill="#9fb4d8" text-anchor="middle">50</text>
+<line x1="488.6" y1="78" x2="488.6" y2="406" stroke="#33456b" stroke-dasharray="3 4"/>
+<text x="488.6" y="424" font-family="monospace" font-size="11" fill="#9fb4d8" text-anchor="middle">75</text>
+<line x1="581.4" y1="78" x2="581.4" y2="406" stroke="#33456b" stroke-dasharray="3 4"/>
+<text x="581.4" y="424" font-family="monospace" font-size="11" fill="#9fb4d8" text-anchor="middle">100</text>
+<text x="198" y="103" font-family="Georgia, serif" font-size="14" fill="#e8eefb" text-anchor="end">comum + sequência</text>
+<rect x="210" y="86" width="29.7" height="22" rx="4" fill="#e4572e"/>
+<text x="247.7" y="103" font-family="monospace" font-size="13" fill="#f4ead2">8.0 bits · nota 7</text>
+<text x="198" y="143" font-family="Georgia, serif" font-size="14" fill="#e8eefb" text-anchor="end">palavra + ano</text>
+<rect x="210" y="126" width="180.9" height="22" rx="4" fill="#f2a03d"/>
+<text x="398.9" y="143" font-family="monospace" font-size="13" fill="#f4ead2">48.7 bits · nota 48</text>
+<text x="198" y="183" font-family="Georgia, serif" font-size="14" fill="#e8eefb" text-anchor="end">fileira do teclado</text>
+<rect x="210" y="166" width="29.7" height="22" rx="4" fill="#e4572e"/>
+<text x="247.7" y="183" font-family="monospace" font-size="13" fill="#f4ead2">8.0 bits · nota 7</text>
+<text x="198" y="223" font-family="Georgia, serif" font-size="14" fill="#e8eefb" text-anchor="end">data de aniversário</text>
+<rect x="210" y="206" width="5.9" height="22" rx="4" fill="#e4572e"/>
+<text x="223.9" y="223" font-family="monospace" font-size="13" fill="#f4ead2">1.6 bits · nota 1</text>
+<text x="198" y="263" font-family="Georgia, serif" font-size="14" fill="#e8eefb" text-anchor="end">repetição</text>
+<rect x="210" y="246" width="3.0" height="22" rx="4" fill="#e4572e"/>
+<text x="221.0" y="263" font-family="monospace" font-size="13" fill="#f4ead2">0.0 bits · nota 0</text>
+<text x="198" y="303" font-family="Georgia, serif" font-size="14" fill="#e8eefb" text-anchor="end">palavra disfarçada</text>
+<rect x="210" y="286" width="280.1" height="22" rx="4" fill="#9bc53d"/>
+<text x="498.1" y="303" font-family="monospace" font-size="13" fill="#f4ead2">75.4 bits · nota 75</text>
+<text x="198" y="343" font-family="Georgia, serif" font-size="14" fill="#e8eefb" text-anchor="end">frase-senha</text>
+<rect x="210" y="326" width="302.0" height="22" rx="4" fill="#9bc53d"/>
+<text x="520.0" y="343" font-family="monospace" font-size="13" fill="#f4ead2">81.3 bits · nota 79</text>
+<text x="198" y="383" font-family="Georgia, serif" font-size="14" fill="#e8eefb" text-anchor="end">aleatória forte</text>
+<rect x="210" y="366" width="462.4" height="22" rx="4" fill="#5bc0a7"/>
+<text x="680.4" y="383" font-family="monospace" font-size="13" fill="#f4ead2">124.5 bits · nota 99</text>
+<text x="36" y="442" font-family="Georgia, serif" font-size="12" fill="#9fb4d8">Marcos: 28 muito fraca · 50 fraca · 75 razoável · 100 forte. Análise 100% local, sem gravar a senha.</text>
+</svg>
