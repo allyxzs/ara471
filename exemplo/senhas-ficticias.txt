@@ -1,0 +1,12 @@
+Senhas FICTÍCIAS para experimentar o Vigia de Senhas — nenhuma é de verdade.
+Nunca escreva uma senha real num arquivo como este.
+
+Experimente (uma por vez, pela entrada padrão):
+
+  printf '%s' 'senha123' | ./bin/ara471 analise
+  printf '%s' 'Futebol2024!' | ./bin/ara471 analise
+  printf '%s' 'cavalo-bateria-grampo-rio-azul-nuvem-9' | ./bin/ara471 analise
+  printf '%s' 'Xk9#mQ2$vL8!pR4&zN7' | ./bin/ara471 analise
+
+Ou rode a ronda completa:  ./bin/ara471 demo
+Ou acenda a guarita web:   ./bin/ara471 serve   →  http://127.0.0.1:4710
